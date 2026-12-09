@@ -1,5 +1,8 @@
 # Data Analytics Portfolio
 
+<img width="1672" height="941" alt="Data Analytics Portfolio Roadmap" src="https://github.com/user-attachments/assets/582daad7-3ad9-4049-98aa-3524880687ed" />
+
+
 A collection of Data Analytics projects demonstrating my skills in data cleaning, exploratory data analysis, statistical analysis, hypothesis testing, experimentation, and data visualization.
 
 ## 🗺️ Project Roadmap
